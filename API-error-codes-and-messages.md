@@ -1,4 +1,7 @@
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Action | Error | Code | Message
+| ------------- | ------------- | ------------- |
+| login | no record for username  | |
+| login  | user disabled  | |
+| login  | user disabled  | |
+| login  | user disabled  | |
+| login  | user disabled  | |
