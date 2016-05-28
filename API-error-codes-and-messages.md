@@ -19,9 +19,10 @@
 | commit | some parsed versions fail XSD validation | | | 400 Bad Request |
 | commit | other generic error related to processing the parsed versions/compositions | | | 400 Bad Request |
 | checkout | ehrUid not provided | | | 400 Bad Request |
-| checkout | compositionUid not proivded | | | 400 Bad Request |
+| checkout | compositionUid not provided | | | 400 Bad Request |
 | checkout | no versions found for the compositionUid | | | 404 Not Found |
-| checkou t| no versions found for the compositionUid | | | 500 Internal Server Error |
+| checkout | the requested composition is not the latest version  | | | 400 Bad Request |
+| checkout | the requested composition is not the latest version  | | | 500 Internal Server Error |
 
 
 
