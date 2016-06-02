@@ -41,14 +41,14 @@
 | /queries/$queryUid | queryUid not provided | | | 400 Bad Request |
 | /queries/$queryUid | query not found | | | 404 Not Found |
 | /queries/$queryUid | requested output format is not supported | | | 400 Bad Request |
-| /queries | requested output format is not supported | | | 400 Bad Request **(TODO)** |
+| /queries | requested output format is not supported | | | 400 Bad Request |
 | /queries/$queryUid/execute | queryUid not provided | | | 400 Bad Request |
 | /queries/$queryUid/execute | organizationUid not provided | | | 400 Bad Request **(To Be Changed)** |
 | /queries/$queryUid/execute | ehrUid provided but an EHR doesn't exists for it | | | 404 Not Found |
 | /queries/$queryUid/execute | the user doesn't have permissions to query the EHR | | | 401 Unauthorized |
 | /queries/$queryUid/execute | query doesn't exists for the given queryUid | | | 404 Not Found |
 | /queries/$queryUid/execute | frontDate or toDate given but have the wrong format | | | 400 Bad Request **(TODO)** |
-| /queries/$queryUid/execute | given group not supported | | | 400 Bad Request **(TODO)** |
+| /queries/$queryUid/execute | given group not supported | | | 400 Bad Request **(TODO)** https://github.com/ppazos/cabolabs-ehrserver/issues/355 |
 | /queries/$queryUid/execute | query doesn't exists for the given queryUid | | | 404 Not Found |
 | /queries/$queryUid/execute | requested output format is not supported | | | 400 Bad Request **(TODO)** |
 
