@@ -1,35 +1,35 @@
 | Action | Error | Code | Message | HTTP Status |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| /login  | no record for provided username  | e1.0001 | | 401 Unauthorized |
-| /login  | user disabled  | e1.0002 | | 401 Unauthorized |
-| /login  | user account expired | e1.0003 | | 401 Unauthorized |
-| /login  | user account locked | e1.0004 | | 401 Unauthorized |
-| /login  | provided password don't match | e1.0005 | | 401 Unauthorized |
-| /login  | no organization number provided | e1.0006 | | 401 Unauthorized |
-| /login  | organization with number provided doesn't exists | e1.0007 | | 401 Unauthorized |
-| /login  | organization not associated with user | e1.0008 | | 401 Unauthorized |
-| /commit | ehrUid not provided | | | 400 Bad Request |
-| /commit | auditSystemId not provided | | | 400 Bad Request |
-| /commit | auditCommitter not provided | | | 400 Bad Request |
-| /commit | no EHR found for the provided ehrUid | | | 400 Bad Request |
-| /commit | user can't access the EHR, it belongs to an organization not associated with the user | | | 400 Bad Request |
-| /commit | request body is empty or versions XML element not found | | | 400 Bad Request |
-| /commit | parsed versions is empty (error during parsing) | | | 400 Bad Request |
-| /commit | parsed versions root node is empty (error accessing the root version element) | | | 400 Bad Request |
-| /commit | some parsed versions fail XSD validation | | | 400 Bad Request |
-| /commit | other generic error related to processing the parsed versions/compositions | | | 400 Bad Request |
-| /checkout | ehrUid not provided | | | 400 Bad Request |
-| /checkout | compositionUid not provided | | | 400 Bad Request |
-| /checkout | user can't access the EHR that contains the composition, because it belongs to an organization not associated with the user | | | 401 Unauthorized **(TODO)** |
-| /checkout | no versions found for the compositionUid | | | 404 Not Found |
-| /checkout | the requested composition is not the latest version | | | 400 Bad Request |
-| /checkout | the requested composition is not the latest version | | | 500 Internal Server Error |
-| /ehrs | requested output format is not supported | e4.0066 | | 400 Bad Request |
-| /ehrs/subjectUid/$subjectUid | subjectUid not provided | e5.0001 | | 400 Bad Request |
-| /ehrs/subjectUid/$subjectUid | patient doesn't exists | e5.0002 | | 404 Not Found |
-| /ehrs/subjectUid/$subjectUid | user can't access the patient, because it belongs to an organization not associated with the user | e5.0003 | | 401 Unauthorized |
-| /ehrs/subjectUid/$subjectUid | the patient doesn't have an EHR | e5.0004 | | 404 Not Found |
-| /ehrs/subjectUid/$subjectUid | requested output format is not supported | e5.0066 | | 400 Bad Request |
+| /login  | no record for provided username  | e01.0001 | | 401 Unauthorized |
+| /login  | user disabled  | e01.0002 | | 401 Unauthorized |
+| /login  | user account expired | e01.0003 | | 401 Unauthorized |
+| /login  | user account locked | e01.0004 | | 401 Unauthorized |
+| /login  | provided password don't match | e01.0005 | | 401 Unauthorized |
+| /login  | no organization number provided | e01.0006 | | 401 Unauthorized |
+| /login  | organization with number provided doesn't exists | e01.0007 | | 401 Unauthorized |
+| /login  | organization not associated with user | e01.0008 | | 401 Unauthorized |
+| /commit | ehrUid not provided | e02. | | 400 Bad Request |
+| /commit | auditSystemId not provided | e02. | | 400 Bad Request |
+| /commit | auditCommitter not provided | e02. | | 400 Bad Request |
+| /commit | no EHR found for the provided ehrUid | e02. | | 400 Bad Request |
+| /commit | user can't access the EHR, it belongs to an organization not associated with the user | e02. | | 400 Bad Request |
+| /commit | request body is empty or versions XML element not found | e02. | | 400 Bad Request |
+| /commit | parsed versions is empty (error during parsing) | e02. | | 400 Bad Request |
+| /commit | parsed versions root node is empty (error accessing the root version element) | e02. | | 400 Bad Request |
+| /commit | some parsed versions fail XSD validation | e02. | | 400 Bad Request |
+| /commit | other generic error related to processing the parsed versions/compositions | e02. | | 400 Bad Request |
+| /checkout | ehrUid not provided | e03. | | 400 Bad Request |
+| /checkout | compositionUid not provided | e03. | | 400 Bad Request |
+| /checkout | user can't access the EHR that contains the composition, because it belongs to an organization not associated with the user | e03. | | 401 Unauthorized **(TODO)** |
+| /checkout | no versions found for the compositionUid | e03. | | 404 Not Found |
+| /checkout | the requested composition is not the latest version | e03. | | 400 Bad Request |
+| /checkout | the requested composition is not the latest version | e03. | | 500 Internal Server Error |
+| /ehrs | requested output format is not supported | e04.0066 | | 400 Bad Request |
+| /ehrs/subjectUid/$subjectUid | subjectUid not provided | e05.0001 | | 400 Bad Request |
+| /ehrs/subjectUid/$subjectUid | patient doesn't exists | e05.0002 | | 404 Not Found |
+| /ehrs/subjectUid/$subjectUid | user can't access the patient, because it belongs to an organization not associated with the user | e05.0003 | | 401 Unauthorized |
+| /ehrs/subjectUid/$subjectUid | the patient doesn't have an EHR | e05.0004 | | 404 Not Found |
+| /ehrs/subjectUid/$subjectUid | requested output format is not supported | e05.0066 | | 400 Bad Request |
 | /ehrs/ehrUid/$ehrUid | ehrUid not provided | e06.0006 | | 400 Bad Request |
 | /ehrs/ehrUid/$ehrUid | the EHR doesn't exists | e06.0007 | | 404 Not Found |
 | /ehrs/ehrUid/$ehrUid | user can't access the EHR, because it belongs to an organization not associated with the user | e06.0008 | | 401 Unauthorized |
@@ -40,7 +40,7 @@
 | /patients/$uid | requested output format is not supported | e08.0066 | | 400 Bad Request |
 | /queries/$queryUid | queryUid not provided | e09.0001 | | 400 Bad Request |
 | /queries/$queryUid | query not found | e09.0002 | | 404 Not Found |
-| /queries/$queryUid | requested output format is not supported | e09.0003 | | 400 Bad Request |
+| /queries/$queryUid | requested output format is not supported | e09.0066 | | 400 Bad Request |
 | /queries/$queryUid/execute | queryUid not provided | e10.0005 | | 400 Bad Request |
 | /queries/$queryUid/execute | organizationUid not provided | e10.0006 | | 400 Bad Request **(To Be Changed)** |
 | /queries/$queryUid/execute | ehrUid provided but an EHR doesn't exists for it | e10.0007 | | 404 Not Found |
