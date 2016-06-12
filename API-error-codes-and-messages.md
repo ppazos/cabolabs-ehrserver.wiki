@@ -12,12 +12,12 @@
 | /commit | auditSystemId not provided | e02. | | 400 Bad Request |
 | /commit | auditCommitter not provided | e02. | | 400 Bad Request |
 | /commit | no EHR found for the provided ehrUid | e02. | | 400 Bad Request |
-| /commit | user can't access the EHR, it belongs to an organization not associated with the user | e02. | | 400 Bad Request |
+| /commit | user can't access the EHR, it belongs to an organization not associated with the user | e02. | | 400 Bad Request *(FIX to 401 Unauthorized)* |
 | /commit | request body is empty or versions XML element not found | e02. | | 400 Bad Request |
 | /commit | parsed versions is empty (error during parsing) | e02. | | 400 Bad Request |
 | /commit | parsed versions root node is empty (error accessing the root version element) | e02. | | 400 Bad Request |
-| /commit | some parsed versions fail XSD validation | e02. | | 400 Bad Request |
-| /commit | other generic error related to processing the parsed versions/compositions | e02. | | 400 Bad Request |
+| /commit | some parsed versions failed XSD validation | e02. | | 400 Bad Request *(TODO: create a RuntimeException "XMLValidationException")* |
+| /commit | other generic error related to processing the parsed versions/compositions *(TODO: specify the internal errors: duplicated file name, folder doesnt exists, cant write to folder, etc. make RUntimeExceptions for everything see #282)* | e02. | | 400 Bad Request |
 | /checkout | ehrUid not provided | e03. | | 400 Bad Request |
 | /checkout | compositionUid not provided | e03. | | 400 Bad Request |
 | /checkout | user can't access the EHR that contains the composition, because it belongs to an organization not associated with the user | e03. | | 401 Unauthorized **(TODO)** |
@@ -51,4 +51,3 @@
 | /queries/$queryUid/execute | query doesn't exists for the given queryUid | | | 404 Not Found |
 | /queries/$queryUid/execute | requested output format is not supported | e10.0066 | | 400 Bad Request **(TODO)** |
 | /queries | requested output format is not supported | e11.0066 | | 400 Bad Request |
-
