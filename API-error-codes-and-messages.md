@@ -51,3 +51,7 @@
 | /queries/$queryUid/execute | query doesn't exists for the given queryUid | | | 404 Not Found |
 | /queries/$queryUid/execute | requested output format is not supported | e10.0066 | | 400 Bad Request **(TODO)** |
 | /queries | requested output format is not supported | e11.0066 | | 400 Bad Request |
+| /contributions| requested output format is not supported | e12.0066 | | 400 Bad Request |
+| /contributions| from date not parsable | e12.0001 | | 400 Bad Request **(TODO: verify parsability)** |
+| /contributions| to date not parsable | e12.0002 | | 400 Bad Request **(TODO: verify parsability)* |
+| /contributions| user can't access the EHR with uid = $ehrUid | e12.0003 | | 400 Bad Request **(TODO: verify permissions by organization)* |
