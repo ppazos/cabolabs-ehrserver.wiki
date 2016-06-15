@@ -46,9 +46,10 @@
 | /queries/$queryUid/execute | ehrUid provided but an EHR doesn't exists for it | e10.0007 | | 404 Not Found |
 | /queries/$queryUid/execute | the user doesn't have permissions to query the EHR | e10.0008 | | 401 Unauthorized |
 | /queries/$queryUid/execute | query doesn't exists for the given queryUid | e10.0009 | | 404 Not Found |
-| /queries/$queryUid/execute | frontDate or toDate given but have the wrong format | e10.0010 | | 400 Bad Request **(TODO)** |
-| /queries/$queryUid/execute | given group not supported | | | 400 Bad Request |
-| /queries/$queryUid/execute | query doesn't exists for the given queryUid | | | 404 Not Found |
+| /queries/$queryUid/execute | frontDate given but has an invalid format | e10.0010 | | 400 Bad Request **(TODO)** |
+| /queries/$queryUid/execute | toDate given but has an invalid format | e10.0011 | | 400 Bad Request **(TODO)** |
+| /queries/$queryUid/execute | given group not supported | e10.0012 | | 400 Bad Request |
+| /queries/$queryUid/execute | query doesn't exists for the given queryUid | e10.0013 | | 404 Not Found |
 | /queries/$queryUid/execute | requested output format is not supported | e10.0066 | | 400 Bad Request **(TODO)** |
 | /queries | requested output format is not supported | e11.0066 | | 400 Bad Request |
 | /contributions| requested output format is not supported | e12.0066 | | 400 Bad Request |
