@@ -46,15 +46,15 @@
 | /queries/$queryUid/execute | ehrUid provided but an EHR doesn't exists for it | e10.0007 | | 404 Not Found |
 | /queries/$queryUid/execute | the user doesn't have permissions to query the EHR | e10.0008 | | 401 Unauthorized |
 | /queries/$queryUid/execute | query doesn't exists for the given queryUid | e10.0009 | | 404 Not Found |
-| /queries/$queryUid/execute | fromDate given but has an invalid format | e10.0010 | | 400 Bad Request **(TODO)** |
-| /queries/$queryUid/execute | toDate given but has an invalid format | e10.0011 | | 400 Bad Request **(TODO)** |
-| /contributions| fromDate and toDate filters are present but fromDate is greater than toDate | e10.0012 | | 400 Bad Request **TODO* |
+| /queries/$queryUid/execute | fromDate given but has an invalid format | e10.0010 | | 400 Bad Request |
+| /queries/$queryUid/execute | toDate given but has an invalid format | e10.0011 | | 400 Bad Request |
+| /queries/$queryUid/execute | fromDate and toDate filters are present but fromDate is greater than toDate | e10.0012 | | 400 Bad Request |
 | /queries/$queryUid/execute | given group not supported | e10.0013 | | 400 Bad Request |
 | /queries/$queryUid/execute | query doesn't exists for the given queryUid | e10.0014 | | 404 Not Found |
-| /queries/$queryUid/execute | requested output format is not supported | e10.0066 | | 400 Bad Request **(TODO)** |
+| /queries/$queryUid/execute | requested output format is not supported | e10.0066 | | 400 Bad Request |
 | /queries | requested output format is not supported | e11.0066 | | 400 Bad Request |
 | /contributions| requested output format is not supported | e12.0066 | | 400 Bad Request |
-| /contributions| from date not parsable | e12.0001 | | 400 Bad Request **(TODO: verify parsability)** |
-| /contributions| to date not parsable | e12.0002 | | 400 Bad Request **(TODO: verify parsability)* |
+| /contributions| from date not parsable | e12.0001 | | 400 Bad Request |
+| /contributions| to date not parsable | e12.0002 | | 400 Bad Request |
 | /contributions| from and to date filters are present but from is greater than to | e12.0003 | | 400 Bad Request |
-| /contributions| user can't access the EHR with uid = $ehrUid | e12.0003 | | 400 Bad Request **(TODO: verify permissions by organization)* |
+| /contributions| user can't access the EHR with uid = $ehrUid | e12.0004 | | 400 Bad Request |
