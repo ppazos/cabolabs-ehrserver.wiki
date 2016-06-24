@@ -16,7 +16,7 @@
 | /commit | request body is empty or versions XML element not found | e02. | | 400 Bad Request |
 | /commit | parsed versions is empty (error during parsing) | e02. | | 400 Bad Request |
 | /commit | parsed versions root node is empty (error accessing the root version element) | e02. | | 400 Bad Request |
-| /commit | some parsed versions failed XSD validation | e02. | | 400 Bad Request *(TODO: create a RuntimeException "XMLValidationException")* |
+| /commit | some parsed versions failed XSD validation | e02. | | 400 Bad Request |
 | /commit | other generic error related to processing the parsed versions/compositions *(TODO: specify the internal errors: duplicated file name, folder doesnt exists, cant write to folder, etc. make RUntimeExceptions for everything see #282)* | e02. | | 400 Bad Request |
 | /checkout | ehrUid not provided | e03. | | 400 Bad Request |
 | /checkout | compositionUid not provided | e03. | | 400 Bad Request |
