@@ -20,7 +20,7 @@
 | /commit | other generic error related to processing the parsed versions/compositions *(TODO: specify the internal errors: duplicated file name, folder doesnt exists, cant write to folder, etc. make RUntimeExceptions for everything see #282)* | e02. | | 400 Bad Request |
 | /checkout | ehrUid not provided | e03. | | 400 Bad Request |
 | /checkout | compositionUid not provided | e03. | | 400 Bad Request |
-| /checkout | user can't access the EHR that contains the composition, because it belongs to an organization not associated with the user | e03. | | 401 Unauthorized **(TODO)** |
+| /checkout | user can't access the EHR that contains the composition, because it belongs to an organization not associated with the user | e03. | | 401 Unauthorized |
 | /checkout | no versions found for the compositionUid | e03. | | 404 Not Found |
 | /checkout | the requested composition is not the latest version | e03. | | 400 Bad Request |
 | /checkout | the requested composition is not the latest version | e03. | | 500 Internal Server Error |
