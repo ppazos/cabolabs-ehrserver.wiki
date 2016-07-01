@@ -4,6 +4,8 @@ http://stackoverflow.com/questions/21592731/grails-xml-marshalling-change-defaul
 
 http://mrhaki.blogspot.com.uy/2014/02/grails-goodness-customize-root-element.html
 
+http://pastebin.com/uddpegzG
+
 
 Marshalling and nulls
 
@@ -19,3 +21,9 @@ Where to put custom marshallers
 
 https://gist.github.com/ktuukkan/8753246
 
+
+Converters source code
+
+http://grepcode.com/file/repo1.maven.org/maven2/org.grails/grails-plugin-converters/2.5.1/grails/converters/XML.java#XML
+
+http://grepcode.com/file/repo1.maven.org/maven2/org.grails/grails-plugin-converters/3.0.4/org/grails/web/converters/marshaller/xml/DomainClassMarshaller.java?av=f
