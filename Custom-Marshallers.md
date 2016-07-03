@@ -1,3 +1,8 @@
+To customize the name, I might need to implement my own marshaller like:
+
+http://grepcode.com/file_/repo1.maven.org/maven2/org.grails/grails-plugin-converters/3.0.4/org/grails/web/converters/marshaller/xml/MapMarshaller.java/?v=source
+
+
 Lists / Collections of X
 
 http://stackoverflow.com/questions/21592731/grails-xml-marshalling-change-default-list-root-element-name
