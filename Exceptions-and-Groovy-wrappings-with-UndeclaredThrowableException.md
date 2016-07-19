@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/19987720/exception-thrown-from-service-not-being-caught-in-controller
