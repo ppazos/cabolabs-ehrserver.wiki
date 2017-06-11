@@ -50,51 +50,51 @@ Add criteria processing for updateInstance:
 
 Add datavalue to queryDataGroupComposition:
 
-`         switch (dataGet.rmTypeName)`
-         `{`
-            `case 'DV_QUANTITY':`
-            `...`
+       switch (dataGet.rmTypeName)
+        {
+            case 'DV_QUANTITY':
+            ...
 
 Add datavalue to queryDataGroupByComposition:
 
-`     switch (colData['type'])`
-     `{`
-       `case 'DV_QUANTITY':`
-       `...`
+    switch (colData['type'])
+    {
+       case 'DV_QUANTITY':
+       ...
 
 Add datavalue to queryDataGroupByPath:
 
-`   switch (dataGet.rmTypeName)`
-   `{`
-     `case 'DV_QUANTITY': // FIXME: this is a bug on adl parser it uses Java types instead of RM ones`
-       `...`
+    switch (dataGet.rmTypeName)
+    {
+       case 'DV_QUANTITY': // FIXME: this is a bug on adl parser it uses Java types instead of RM ones
+         ...
 
 Add datavalue to executeComposition:
 
-`switch (idxtype)`
-`{`
-   `// ADL Parser bug: uses Java class names instead of RM Type Names...`
-   `// FIXME: we are not working with ADL any more, the java types can be removed...`
-   `case 'DV_DATE_TIME':`
-      `...`
+    switch (idxtype)
+    {
+       // ADL Parser bug: uses Java class names instead of RM Type Names...
+      // FIXME: we are not working with ADL any more, the java types can be removed...
+      case 'DV_DATE_TIME':
+        ...
 
 
 6. grails-app/views/query/create.gsp
 
 For datavalues that can have possible values from archetype/template:
 
-`var possible_values;`
-`switch (datatype)`
-`{`
-  `case 'DV_CODED_TEXT':`
-    `possible_values = conditions['codes'];`
-    `delete conditions['codes']; // Deletes the codes attribute`
-  `break;`
-  `case 'DV_QUANTITY':`
-    `possible_values = conditions['units'];`
-    `delete conditions['units']; // Deletes the codes attribute`
-  `break;`
-`}`
+    var possible_values;
+    switch (datatype)
+    {
+       case 'DV_CODED_TEXT':
+          possible_values = conditions['codes'];
+          delete conditions['codes']; // Deletes the codes attribute
+       break;
+       case 'DV_QUANTITY':
+          possible_values = conditions['units'];
+          delete conditions['units']; // Deletes the codes attribute
+       break;
+    }
 
 
 For datavalues that have specific HTML5 input types for the criteria:
