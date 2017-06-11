@@ -15,37 +15,37 @@ Create class for the specific datavalue, that will be instantiated by the data i
 
 Create correspondent indexing method:
 
-`   private DvXXXXXIndex create_DV_XXXXX_index(`
-      `GPathResult node,`
-      `String templateId, String path,`
-      `String archetypeId, String archetypePath,`
-      `CompositionIndex owner)`
+    private DvXXXXXIndex create_DV_XXXXX_index(
+      GPathResult node,
+      String templateId, String path,
+      String archetypeId, String archetypePath,
+      CompositionIndex owner)
 
 
 4. grails-app/controllers/com/cabolabs/ehrserver/query/QueryController.groovy
 
 Add criteria:
 
-`   def getCriteriaSpec(String archetypeId, String path, String datatype)`
-   `{`
-      `// TODO: simplificar a metodo dinamico + try catch por si pide cualquier cosa.`
-      `def res = []`
-      `switch (datatype) {`
-        `case 'DV_QUANTITY':`
-         `res = DataCriteriaDV_QUANTITY.criteriaSpec(archetypeId, path)`
-        `break`
-        `...`
+    def getCriteriaSpec(String archetypeId, String path, String datatype)
+    {
+      // TODO: simplificar a metodo dinamico + try catch por si pide cualquier cosa.
+      def res = []
+      switch (datatype) {
+        case 'DV_QUANTITY':
+         res = DataCriteriaDV_QUANTITY.criteriaSpec(archetypeId, path)
+        break
+        ...
 
 
 5. grails-app/domain/com/cabolabs/ehrserver/query/Query.groovy
 
 Add criteria processing for updateInstance:
 
-`         json.where.each { criteria ->`
+       json.where.each { criteria ->
             
-            `switch (criteria['class']) {`
-               `case 'DataCriteriaDV_QUANTITY':`
-               `...`
+            switch (criteria['class']) {
+               case 'DataCriteriaDV_QUANTITY':
+               ...
 
 
 Add datavalue to queryDataGroupComposition:
