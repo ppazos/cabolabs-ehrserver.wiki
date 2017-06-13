@@ -6,7 +6,7 @@ This is a list of changes needed to support new datavalues.
 Add datavalue to the enum.
 
 
-2. grails-app/domain/ehr/clinical_documents/data/DvXXXXIndex.groovy
+2. grails-app/domain/com/cabolabs/ehrserver/ehr/clinical_documents/data/DvXXXXIndex.groovy
 
 Create class for the specific datavalue, that will be instantiated by the data indexer.
 
