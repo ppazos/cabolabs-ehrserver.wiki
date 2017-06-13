@@ -99,14 +99,14 @@ For datavalues that can have possible values from archetype/template:
 
 For datavalues that have specific HTML5 input types for the criteria:
 
-`var input_type = 'text';`
-`var class_type = '';`
-`switch ( datatype )`
-`{`
-  `case 'DV_QUANTITY':`
-    `if (attr == 'magnitude') input_type = 'number';`
-  `break;`
-  `...`
+    var input_type = 'text';
+    var class_type = '';
+    switch ( datatype )
+    {
+      case 'DV_QUANTITY':
+        if (attr == 'magnitude') input_type = 'number';
+      break;
+      ...
 
 
 7. grails-app/assets/javascripts/query_test_and_execution.js
@@ -116,7 +116,8 @@ For datavalues that have specific HTML5 input types for the criteria:
 Add builder to var point_builders.
 
 Add datavalue to array:
-   if ( $.inArray(dviseries.type, ['DV_QUANTITY', 'DV_COUNT', 'DV_PROPORTION', 'DV_ORDINAL', 'DV_DURATION']) == -1)
+
+    if ( $.inArray(dviseries.type, ['DV_QUANTITY', 'DV_COUNT', 'DV_PROPORTION', 'DV_ORDINAL', 'DV_DURATION']) == -1)
 
 
 
