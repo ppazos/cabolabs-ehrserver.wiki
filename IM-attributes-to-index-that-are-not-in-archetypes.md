@@ -1,16 +1,16 @@
-`INSTRUCTION.narrative <DV_TEXT>`
-`INSTRUCTION.expiry_time <DV_DATE_TIME>`
-`ACTIVITY.timing <DV_PARSABLE>`
-`ACTIVITY.action_archetype_id <String> // this is on archetypes but needs to be indexed`
-`ACTION.time <DV_DATE_TIME>`
-`ISM_TRANSITION.current_state <DV_CODED_TEXT>`
-`ISM_TRANSITION.transition <DV_CODED_TEXT>`
-`ISM_TRANSITION.careflow_step <DV_CODED_TEXT>`
-`HISTORY.origin <DV_DATE_TIME>`
-`HISTORY.period <DV_DURATION>`
-`HISTORY.duration <DV_DURATION>`
-`EVENT.time <DV_DATE_TIME>`
-`INTERVAL_EVENT.width <DV_DURATION>`
-`INTERVAL_EVENT.sample_count <Integer>`
-`INTERVAL_EVENT.math_function <DV_CODED_TEXT>`
-`ELEMENT.null_flavour <DV_CODED_TEXT>`
+    INSTRUCTION.narrative <DV_TEXT>
+    INSTRUCTION.expiry_time <DV_DATE_TIME>
+    ACTIVITY.timing <DV_PARSABLE>
+    ACTIVITY.action_archetype_id <String> // this is on archetypes but needs to be indexed
+    ACTION.time <DV_DATE_TIME>
+    ISM_TRANSITION.current_state <DV_CODED_TEXT>
+    ISM_TRANSITION.transition <DV_CODED_TEXT>
+    ISM_TRANSITION.careflow_step <DV_CODED_TEXT>
+    HISTORY.origin <DV_DATE_TIME>
+    HISTORY.period <DV_DURATION>
+    HISTORY.duration <DV_DURATION>
+    EVENT.time <DV_DATE_TIME>
+    INTERVAL_EVENT.width <DV_DURATION>
+    INTERVAL_EVENT.sample_count <Integer>
+    INTERVAL_EVENT.math_function <DV_CODED_TEXT>
+    ELEMENT.null_flavour <DV_CODED_TEXT>
