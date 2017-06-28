@@ -5,7 +5,8 @@
     ACTIVITY.timing <DV_PARSABLE>
     ACTIVITY.action_archetype_id <String> // this is on archetypes but needs to be indexed
     ACTION.time <DV_DATE_TIME> // this is indexed if the instances has the @xsi:type declared
-    ISM_TRANSITION.current_state <DV_CODED_TEXT>
+    ACTION.ism_transition <ISM_TRANSITION>
+    ISM_TRANSITION.current_state <DV_CODED_TEXT> // this will be indexed because of ^
     ISM_TRANSITION.transition <DV_CODED_TEXT>
     ISM_TRANSITION.careflow_step <DV_CODED_TEXT>
     HISTORY.origin <DV_DATE_TIME>
