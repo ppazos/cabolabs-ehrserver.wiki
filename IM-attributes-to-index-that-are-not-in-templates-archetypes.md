@@ -1,8 +1,9 @@
+    COMPOSITION.composer <PARTY_IDENTIFIED> // need to index to search by composer as a filter param on queries
     INSTRUCTION.narrative <DV_TEXT>
     INSTRUCTION.expiry_time <DV_DATE_TIME>
     ACTIVITY.timing <DV_PARSABLE>
     ACTIVITY.action_archetype_id <String> // this is on archetypes but needs to be indexed
-    ACTION.time <DV_DATE_TIME>
+    ACTION.time <DV_DATE_TIME> // this is indexed if the instances has the @xsi:type declared
     ISM_TRANSITION.current_state <DV_CODED_TEXT>
     ISM_TRANSITION.transition <DV_CODED_TEXT>
     ISM_TRANSITION.careflow_step <DV_CODED_TEXT>
