@@ -1,4 +1,4 @@
-    COMPOSITION.composer <PARTY_IDENTIFIED> // this is indexed as doctor_proxy
+    COMPOSITION.composer <PARTY_IDENTIFIED> // need to index to search by composer as a filter param on queries, similar to this is the audit committer indexed as doctor_proxy
     COMPOSITION.context.setting <DV_CODED_TEXT>
     INSTRUCTION.narrative <DV_TEXT>
     INSTRUCTION.expiry_time <DV_DATE_TIME>
