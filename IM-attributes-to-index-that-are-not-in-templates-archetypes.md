@@ -1,4 +1,5 @@
     COMPOSITION.composer <PARTY_IDENTIFIED> // need to index to search by composer as a filter param on queries
+    COMPOSITION.context.setting <DV_CODED_TEXT>
     INSTRUCTION.narrative <DV_TEXT>
     INSTRUCTION.expiry_time <DV_DATE_TIME>
     ACTIVITY.timing <DV_PARSABLE>
