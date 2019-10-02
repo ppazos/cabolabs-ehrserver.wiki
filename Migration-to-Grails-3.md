@@ -14,7 +14,13 @@
 + changed org.codehaus.groovy.grails.web.json.JSONObject to org.grails.web.json.JSONObject
 + changed org.codehaus.groovy.grails.commons.GrailsDomainClass to grails.core.GrailsDomainClass
 
-# unused includes
+## Unused includes
 
 + removed import org.codehaus.groovy.grails.commons.GrailsDomainClass from UserRole
 
+
+# SEC removal
+
+## Need to change the sec:xxx taglibs to check if the logged user has a role
+
++ this is used in a lot of places in the GSP, like in the admin layout
