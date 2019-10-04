@@ -29,3 +29,6 @@
 # TODOs
 
 ## Need to change all references to requestMap because that is part of Spring Sec, we need another way of checking permissions per role per path, check migration of that on NG
+
+
+# Change domain.constraints to domain.constrainedProperties
