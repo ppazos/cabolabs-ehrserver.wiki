@@ -24,3 +24,8 @@
 ## Need to change the sec:xxx taglibs to check if the logged user has a role
 
 + this is used in a lot of places in the GSP, like in the admin layout
+
+
+# TODOs
+
+## Need to change all references to requestMap because that is part of Spring Sec, we need another way of checking permissions per role per path, check migration of that on NG
